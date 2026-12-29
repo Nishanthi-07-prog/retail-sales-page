@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 30px; }
+h1 { color: green; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #999; padding: 8px; }
+th { background-color: #d9e8f5; }
